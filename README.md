@@ -65,7 +65,7 @@ For persistent storage with SQLite:
 ```python
 from sqlitedict import SqliteDict
 
-mydict = SqliteDict('./my_db.sqlite', autocommit=True)
+mydict = SqliteDict("./my_db.sqlite", autocommit=True)
 h = henge.Henge(mydict, schemas=schemas)
 ```
 
